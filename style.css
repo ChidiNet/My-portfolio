@@ -1,0 +1,59 @@
+h2 {
+    color: crimson;
+    font-size:1.7rem;
+    font-weight:700;
+    text-align: left;
+}
+    
+
+p {
+    font-size: 1rem;
+    line-weight: 1.8;
+    font-weight: 400;
+}
+
+#home {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow:0 4px 12px rgba(0, 0, 0, 0.08);
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+}
+
+#about, #hobbies, #skills, #projects, #contact, div {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow:0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+header {
+    background-color: crimson;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    color: crimson;
+    font-weight: 500;
+    text-decoration: none;    
+}
+
+footer {
+    background-color: crimson;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
